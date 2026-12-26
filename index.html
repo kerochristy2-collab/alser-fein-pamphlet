@@ -1,0 +1,2293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#082448">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="description" content="بامفلت أمسية السر فين؟! — الكلية الإكليريكية اللاهوتية للأقباط الأرثوذكس بالأنبا رويس — السبت 2 / 1 / 2027">
+    <title>بامفلت أمسية: السر فين؟! | الكلية الإكليريكية اللاهوتية</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23082448' stroke='%23E4BC56' stroke-width='4'/%3E%3Crect x='29' y='14' width='6' height='36' rx='2' fill='%23FFE17D'/%3E%3Crect x='17' y='26' width='30' height='6' rx='2' fill='%23FFE17D'/%3E%3C/svg%3E">
+    <!-- Progressive enhancement font when online; crisp Arabic system fonts offline -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sky: #2EA2DA;
+            --royal: #105190;
+            --navy: #082448;
+            --gold: #E4BC56;
+            --gold-bright: #FFE17D;
+            --ivory: #FCFBF7;
+            --emerald: #059669;
+            --emerald-dark: #047857;
+            --slate-600: #475569;
+            --slate-500: #64748b;
+            --sky-50: #f0f9ff;
+            --sky-100: #e0f2fe;
+            --sky-200: #bae6fd;
+            --rose-50: #fff1f2;
+            --rose-100: #ffe4e6;
+            --rose-200: #fecdd3;
+            --rose-700: #be123c;
+            --font-main: 'Cairo', 'Tajawal', 'Segoe UI', 'Geeza Pro', 'Tahoma', 'Arial', sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-family: var(--font-main);
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(160deg, #e8f6ff 0%, #f5f9ff 45%, #fff9eb 100%);
+            color: var(--navy);
+            font-family: var(--font-main);
+            line-height: 1.5;
+            overflow-x: clip;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button, input {
+            font-family: inherit;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        .w-full { width: 100%; }
+        .h-full { height: 100%; }
+        .hidden { display: none !important; }
+
+        /* =========================================================
+           1. STICKY TOP NAVIGATION
+        ========================================================= */
+        .top-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(8, 36, 72, 0.96);
+            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(228, 188, 86, 0.42);
+            box-shadow: 0 10px 24px -8px rgba(8, 36, 72, 0.35);
+        }
+
+        .nav-inner {
+            max-width: 1024px;
+            margin: 0 auto;
+            padding: 0 12px;
+            height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .nav-brand-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 9999px;
+            background: rgba(228, 188, 86, 0.2);
+            border: 1px solid var(--gold-bright);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold-bright);
+        }
+
+        .nav-brand-icon svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        .nav-brand-label {
+            display: none;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            overflow-x: auto;
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+            padding: 2px 0;
+        }
+
+        .nav-links::-webkit-scrollbar {
+            display: none;
+        }
+
+        .nav-link {
+            padding: 6px 8px;
+            border-radius: 9999px;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.95);
+            white-space: nowrap;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .nav-link:hover, .nav-link:focus-visible {
+            background: rgba(255, 255, 255, 0.12);
+            color: var(--gold-bright);
+        }
+
+        .nav-progress-pill {
+            display: none;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 12px;
+            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(228, 188, 86, 0.45);
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--gold-bright);
+            flex-shrink: 0;
+        }
+
+        .nav-pdf-btn {
+            display: none;
+            align-items: center;
+            gap: 5px;
+            padding: 7px 13px;
+            border-radius: 9999px;
+            background: var(--gold);
+            color: var(--navy);
+            font-weight: 800;
+            font-size: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+            transition: background-color 0.2s ease;
+            flex-shrink: 0;
+        }
+
+        .nav-pdf-btn:hover {
+            background: var(--gold-bright);
+        }
+
+        .nav-pdf-btn svg {
+            width: 15px;
+            height: 15px;
+        }
+
+        /* =========================================================
+           2. HERO SECTION
+        ========================================================= */
+        .hero-bg {
+            background: linear-gradient(135deg, #082448 0%, #105190 48%, #2EA2DA 100%);
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+            padding: 36px 16px 42px;
+            border-bottom: 4px solid var(--gold);
+            box-shadow: 0 20px 36px -14px rgba(8, 36, 72, 0.42);
+        }
+
+        .hero-rays {
+            position: absolute;
+            inset: -50%;
+            background: repeating-conic-gradient(
+                from 0deg,
+                rgba(255, 225, 125, 0.08) 0deg 10deg,
+                transparent 10deg 20deg
+            );
+            animation: slowSpin 80s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes slowSpin {
+            to { transform: rotate(360deg); }
+        }
+
+        .sparkle {
+            position: absolute;
+            border-radius: 9999px;
+            background: var(--gold-bright);
+            box-shadow: 0 0 10px 2px rgba(255, 225, 125, 0.75);
+            animation: twinkle 2.8s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.25; transform: scale(0.7); }
+            50% { opacity: 1; transform: scale(1.25); }
+        }
+
+        .hero-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .hero-crest {
+            margin: 0 auto 16px;
+            width: 112px;
+            height: 112px;
+            filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.35));
+        }
+
+        .hero-org {
+            margin: 0 0 8px;
+            color: #e0f2fe;
+            font-weight: 700;
+            font-size: 14px;
+            letter-spacing: 0.01em;
+        }
+
+        .hero-title {
+            margin: 0 0 16px;
+            font-size: 32px;
+            font-weight: 900;
+            line-height: 1.25;
+        }
+
+        .gold-text {
+            color: var(--gold-bright);
+            background: linear-gradient(90deg, #FFE17D, #E4BC56, #FFF3B8, #E4BC56);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shine 4.5s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        .verse-box {
+            display: inline-block;
+            background: rgba(8, 36, 72, 0.6);
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(228, 188, 86, 0.72);
+            border-radius: 18px;
+            padding: 12px 22px;
+            margin-bottom: 24px;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.22);
+        }
+
+        .verse-text {
+            margin: 0;
+            color: var(--gold-bright);
+            font-weight: 800;
+            font-size: 17px;
+        }
+
+        .verse-ref {
+            margin: 3px 0 0;
+            color: #e0f2fe;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 11px;
+            text-align: right;
+        }
+
+        .info-card {
+            background: rgba(255, 255, 255, 0.13);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.26);
+            border-radius: 18px;
+            padding: 13px 14px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 4px 14px rgba(8, 36, 72, 0.16);
+        }
+
+        .info-card.highlight {
+            border-color: rgba(255, 225, 125, 0.55);
+        }
+
+        .info-emoji {
+            font-size: 24px;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        .info-label {
+            font-size: 12px;
+            color: #e0f2fe;
+        }
+
+        .info-label.gold {
+            color: var(--gold-bright);
+            font-weight: 700;
+        }
+
+        .info-value {
+            font-weight: 800;
+            font-size: 14px;
+            color: #ffffff;
+        }
+
+        .info-sub {
+            font-size: 12px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .hero-actions {
+            margin-top: 26px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn-hero-primary {
+            padding: 11px 22px;
+            border-radius: 9999px;
+            background: var(--gold);
+            color: var(--navy);
+            font-weight: 800;
+            font-size: 14px;
+            box-shadow: 0 10px 20px -6px rgba(0, 0, 0, 0.35);
+            transition: transform 0.15s ease, background-color 0.2s ease;
+        }
+
+        .btn-hero-primary:hover {
+            background: var(--gold-bright);
+            transform: translateY(-1px);
+        }
+
+        .btn-hero-secondary {
+            padding: 11px 22px;
+            border-radius: 9999px;
+            background: #ffffff;
+            color: var(--royal);
+            font-weight: 800;
+            font-size: 14px;
+            box-shadow: 0 10px 20px -6px rgba(0, 0, 0, 0.3);
+            transition: transform 0.15s ease, background-color 0.2s ease;
+        }
+
+        .btn-hero-secondary:hover {
+            background: var(--sky-50);
+            transform: translateY(-1px);
+        }
+
+        .btn-hero-pdf-mobile {
+            padding: 10px 18px;
+            border-radius: 9999px;
+            background: rgba(8, 36, 72, 0.8);
+            border: 1px solid rgba(228, 188, 86, 0.55);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        /* =========================================================
+           3. MAIN CONTAINER & SECTION HEADERS
+        ========================================================= */
+        .main-wrap {
+            flex: 1;
+            width: 100%;
+            max-width: 1024px;
+            margin: 0 auto;
+            padding: 36px 16px 44px;
+            display: flex;
+            flex-direction: column;
+            gap: 56px;
+        }
+
+        .section-anchor {
+            scroll-margin-top: 74px;
+        }
+
+        .section-head {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .section-pill {
+            display: inline-block;
+            padding: 5px 14px;
+            border-radius: 9999px;
+            font-weight: 800;
+            font-size: 12px;
+            margin-bottom: 8px;
+        }
+
+        .section-pill.royal {
+            background: rgba(16, 81, 144, 0.1);
+            color: var(--royal);
+            border: 1px solid rgba(16, 81, 144, 0.22);
+        }
+
+        .section-pill.gold {
+            background: rgba(228, 188, 86, 0.26);
+            color: var(--navy);
+            border: 1px solid rgba(228, 188, 86, 0.55);
+        }
+
+        .section-title {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--navy);
+        }
+
+        .section-underline {
+            width: 96px;
+            height: 6px;
+            border-radius: 9999px;
+            background: linear-gradient(to left, var(--gold), var(--sky));
+            margin: 12px auto 0;
+        }
+
+        .section-desc {
+            font-size: 14px;
+            color: var(--slate-600);
+            margin: 12px auto 0;
+            max-width: 560px;
+        }
+
+        /* =========================================================
+           4. PROGRESS PANEL
+        ========================================================= */
+        .progress-panel {
+            position: sticky;
+            top: 64px;
+            z-index: 30;
+            background: rgba(255, 255, 255, 0.96);
+            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: blur(12px);
+            border-radius: 24px;
+            padding: 15px 16px;
+            box-shadow: 0 14px 30px -12px rgba(8, 36, 72, 0.22);
+            border: 2px solid rgba(228, 188, 86, 0.65);
+            margin-bottom: 26px;
+        }
+
+        .progress-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .progress-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .progress-trophy {
+            font-size: 22px;
+            line-height: 1;
+        }
+
+        .progress-heading {
+            margin: 0;
+            font-weight: 900;
+            color: var(--navy);
+            font-size: 14px;
+        }
+
+        .progress-status {
+            margin: 2px 0 0;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--royal);
+        }
+
+        .btn-reset {
+            padding: 7px 13px;
+            border-radius: 9999px;
+            background: var(--rose-50);
+            color: var(--rose-700);
+            border: 1px solid var(--rose-200);
+            font-size: 12px;
+            font-weight: 800;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-reset:hover {
+            background: var(--rose-100);
+        }
+
+        .progress-track {
+            width: 100%;
+            height: 18px;
+            background: var(--sky-100);
+            border-radius: 9999px;
+            overflow: hidden;
+            box-shadow: inset 0 2px 4px rgba(8, 36, 72, 0.1);
+            border: 1px solid var(--sky-200);
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 9999px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 0 8px;
+            background: linear-gradient(90deg, #E4BC56, #FFE17D, #2EA2DA, #FFE17D);
+            background-size: 200% 100%;
+            animation: barMove 3.5s linear infinite;
+            transition: width 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes barMove {
+            to { background-position: 200% 0; }
+        }
+
+        .progress-pct {
+            font-size: 10px;
+            font-weight: 900;
+            color: var(--navy);
+        }
+
+        /* =========================================================
+           5. PROGRAM CARDS GRID
+        ========================================================= */
+        .program-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+
+        .segment-card {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 10px 26px -10px rgba(8, 36, 72, 0.16);
+            border: 2px solid var(--sky-100);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+        }
+
+        .segment-card.completed {
+            border-color: #22c55e;
+            box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.18), 0 12px 24px -10px rgba(34, 197, 94, 0.25);
+        }
+
+        .segment-art {
+            position: relative;
+            height: 96px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .segment-card.completed .segment-art {
+            filter: saturate(0.85);
+            opacity: 0.9;
+        }
+
+        .badge-num {
+            position: absolute;
+            top: 10px;
+            right: 12px;
+            padding: 2px 10px;
+            border-radius: 9999px;
+            background: rgba(8, 36, 72, 0.78);
+            color: var(--gold-bright);
+            font-weight: 900;
+            font-size: 11px;
+            border: 1px solid rgba(228, 188, 86, 0.45);
+        }
+
+        .badge-time {
+            position: absolute;
+            top: 10px;
+            left: 12px;
+            padding: 2px 10px;
+            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.96);
+            color: var(--navy);
+            font-weight: 800;
+            font-size: 11px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+        }
+
+        .segment-body {
+            padding: 16px 18px 18px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 14px;
+        }
+
+        .segment-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+
+        .badge-duration {
+            padding: 3px 10px;
+            border-radius: 9999px;
+            background: var(--sky-50);
+            color: var(--royal);
+            font-size: 12px;
+            font-weight: 800;
+            border: 1px solid var(--sky-200);
+        }
+
+        .badge-done {
+            padding: 3px 10px;
+            border-radius: 9999px;
+            background: #d1fae5;
+            color: #065f46;
+            font-size: 12px;
+            font-weight: 900;
+        }
+
+        .segment-title {
+            margin: 0;
+            font-weight: 900;
+            color: var(--navy);
+            font-size: 17px;
+            line-height: 1.4;
+        }
+
+        .segment-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding-top: 10px;
+            border-top: 1px solid #f1f5f9;
+        }
+
+        .btn-complete {
+            padding: 9px 16px;
+            border-radius: 9999px;
+            font-size: 13px;
+            font-weight: 800;
+            background: var(--navy);
+            color: var(--gold-bright);
+            box-shadow: 0 2px 6px rgba(8, 36, 72, 0.16);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .btn-complete:hover {
+            background: var(--royal);
+        }
+
+        .segment-card.completed .btn-complete {
+            background: var(--emerald);
+            color: #ffffff;
+        }
+
+        .segment-card.completed .btn-complete:hover {
+            background: var(--emerald-dark);
+        }
+
+        .btn-choir {
+            padding: 8px 14px;
+            border-radius: 9999px;
+            background: rgba(228, 188, 86, 0.25);
+            color: var(--navy);
+            border: 1px solid var(--gold);
+            font-size: 12px;
+            font-weight: 800;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-choir:hover {
+            background: rgba(228, 188, 86, 0.42);
+        }
+
+        /* =========================================================
+           6. HYMNS CONTROLS & ACCORDION CARDS
+        ========================================================= */
+        .hymns-controls {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 16px;
+            box-shadow: 0 10px 24px -10px rgba(8, 36, 72, 0.14);
+            border: 1px solid var(--sky-100);
+            margin-bottom: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .hymns-controls-row {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .search-wrap {
+            position: relative;
+            flex: 1;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 11px 40px 11px 16px;
+            border-radius: 16px;
+            background: var(--sky-50);
+            border: 1px solid var(--sky-200);
+            color: var(--navy);
+            font-size: 14px;
+            font-weight: 600;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .search-input:focus {
+            border-color: var(--royal);
+        }
+
+        .search-icon {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            color: rgba(16, 81, 144, 0.65);
+            pointer-events: none;
+        }
+
+        .reading-tools {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .font-stepper {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background: var(--sky-50);
+            padding: 4px 8px;
+            border-radius: 9999px;
+            border: 1px solid var(--sky-200);
+        }
+
+        .btn-font {
+            width: 34px;
+            height: 34px;
+            border-radius: 9999px;
+            background: #ffffff;
+            color: var(--navy);
+            font-weight: 900;
+            font-size: 13px;
+            box-shadow: 0 2px 5px rgba(8, 36, 72, 0.1);
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-font:hover {
+            background: var(--gold);
+        }
+
+        .btn-night {
+            padding: 9px 15px;
+            border-radius: 9999px;
+            background: var(--navy);
+            color: var(--gold-bright);
+            font-size: 12px;
+            font-weight: 800;
+            box-shadow: 0 3px 8px rgba(8, 36, 72, 0.2);
+            transition: opacity 0.2s ease;
+        }
+
+        .btn-night:hover {
+            opacity: 0.9;
+        }
+
+        .filter-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding-top: 2px;
+        }
+
+        .filter-btn {
+            padding: 7px 14px;
+            border-radius: 9999px;
+            font-size: 12px;
+            font-weight: 700;
+            background: var(--sky-50);
+            color: var(--navy);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            background: var(--sky-100);
+        }
+
+        .filter-btn.is-active {
+            background: var(--navy);
+            color: var(--gold-bright);
+            font-weight: 800;
+        }
+
+        .hymns-list {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .accordion-item {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 12px 28px -12px rgba(8, 36, 72, 0.2);
+            border: 2px solid var(--sky-100);
+            overflow: hidden;
+        }
+
+        .accordion-trigger {
+            width: 100%;
+            text-align: right;
+            color: #ffffff;
+            padding: 0;
+            display: block;
+            transition: opacity 0.2s ease;
+        }
+
+        .accordion-trigger:hover {
+            opacity: 0.96;
+        }
+
+        .hymn-art {
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+        }
+
+        .hymn-header-row {
+            padding: 15px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .hymn-header-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .hymn-num {
+            width: 36px;
+            height: 36px;
+            border-radius: 9999px;
+            background: rgba(228, 188, 86, 0.25);
+            border: 2px solid var(--gold-bright);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            color: var(--gold-bright);
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .hymn-title {
+            margin: 0;
+            font-weight: 900;
+            font-size: 17px;
+            line-height: 1.35;
+        }
+
+        .hymn-subtitle {
+            margin: 2px 0 0;
+            font-size: 12px;
+            color: #e0f2fe;
+        }
+
+        .accordion-icon {
+            width: 24px;
+            height: 24px;
+            color: var(--gold-bright);
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        /* Progressive enhancement: when JS is OFF, all hymns remain visible! */
+        .accordion-content {
+            overflow: hidden;
+            transition: max-height 0.45s ease, opacity 0.3s ease;
+        }
+
+        html.js-enabled .accordion-content {
+            max-height: 0;
+            opacity: 0;
+        }
+
+        html.js-enabled .accordion-item.active .accordion-content {
+            max-height: 4000px;
+            opacity: 1;
+        }
+
+        html.js-enabled .accordion-item.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+
+        .lyrics-surface {
+            background: rgba(252, 251, 247, 0.85);
+            padding: 20px 18px 26px;
+            text-align: center;
+            color: var(--navy);
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        .lyrics-toolbar {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 14px;
+        }
+
+        .btn-copy {
+            padding: 7px 14px;
+            border-radius: 9999px;
+            background: #ffffff;
+            color: var(--royal);
+            border: 1px solid var(--sky-200);
+            font-size: 12px;
+            font-weight: 800;
+            box-shadow: 0 2px 6px rgba(8, 36, 72, 0.08);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .btn-copy:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .lyrics-body {
+            line-height: 2.05;
+            font-weight: 700;
+            word-break: break-word;
+        }
+
+        .lyrics-divider {
+            color: var(--gold);
+            font-weight: 900;
+            letter-spacing: 0.2em;
+            margin: 14px 0;
+        }
+
+        .lyrics-spacer {
+            height: 12px;
+        }
+
+        .empty-search {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 32px 16px;
+            text-align: center;
+            color: var(--slate-500);
+            font-weight: 700;
+            box-shadow: 0 8px 20px -10px rgba(8, 36, 72, 0.14);
+        }
+
+        /* Night Reading Mode for Hymns */
+        .night-reading .lyrics-surface {
+            background: #0b1c36 !important;
+            color: #f4f7fb !important;
+        }
+
+        .night-reading .lyrics-divider {
+            color: var(--gold-bright) !important;
+        }
+
+        .night-reading .btn-copy {
+            background: rgba(255, 225, 125, 0.12);
+            color: var(--gold-bright);
+            border-color: rgba(255, 225, 125, 0.35);
+        }
+
+        /* =========================================================
+           7. ABOUT / LEADERSHIP SECTION
+        ========================================================= */
+        .about-card {
+            background: linear-gradient(135deg, #082448 0%, #105190 55%, #2EA2DA 100%);
+            color: #ffffff;
+            border-radius: 26px;
+            padding: 28px 18px;
+            box-shadow: 0 20px 36px -14px rgba(8, 36, 72, 0.38);
+            border: 2px solid rgba(228, 188, 86, 0.55);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .about-inner {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+
+        .about-pill {
+            display: inline-block;
+            padding: 5px 14px;
+            border-radius: 9999px;
+            background: rgba(228, 188, 86, 0.2);
+            border: 1px solid var(--gold-bright);
+            color: var(--gold-bright);
+            font-weight: 800;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .about-title {
+            margin: 0 0 18px;
+            font-size: 24px;
+            font-weight: 900;
+        }
+
+        .leaders-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        .leader-card {
+            background: rgba(255, 255, 255, 0.11);
+            -webkit-backdrop-filter: blur(6px);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(228, 188, 86, 0.42);
+            border-radius: 18px;
+            padding: 16px 14px;
+        }
+
+        .leader-emoji {
+            font-size: 26px;
+            margin-bottom: 4px;
+        }
+
+        .leader-prefix {
+            font-size: 12px;
+            color: #e0f2fe;
+        }
+
+        .leader-name {
+            font-weight: 800;
+            color: var(--gold-bright);
+            font-size: 15px;
+            margin-top: 4px;
+        }
+
+        .leader-role {
+            font-size: 11.5px;
+            color: rgba(255, 255, 255, 0.88);
+            margin-top: 3px;
+            line-height: 1.5;
+        }
+
+        /* =========================================================
+           8. TOAST, CONFETTI & FOOTER
+        ========================================================= */
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 60;
+            background: var(--navy);
+            color: var(--gold-bright);
+            border: 1px solid var(--gold);
+            padding: 10px 20px;
+            border-radius: 9999px;
+            box-shadow: 0 14px 28px rgba(8, 36, 72, 0.35);
+            font-size: 13px;
+            font-weight: 700;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .confetti-pop {
+            position: fixed;
+            width: 8px;
+            height: 8px;
+            border-radius: 2px;
+            pointer-events: none;
+            z-index: 9999;
+            animation: confettiFall 0.9s ease-out forwards;
+        }
+
+        @keyframes confettiFall {
+            0% { transform: translate(0, 0) rotate(0deg) scale(1); opacity: 1; }
+            100% { transform: translate(var(--tx), var(--ty)) rotate(360deg) scale(0.3); opacity: 0; }
+        }
+
+        .site-footer {
+            background: var(--navy);
+            color: #ffffff;
+            padding: 24px 16px;
+            text-align: center;
+            border-top: 4px solid var(--gold);
+            margin-top: 24px;
+        }
+
+        .footer-title {
+            margin: 0 0 6px;
+            font-weight: 800;
+            color: var(--gold-bright);
+            font-size: 14px;
+        }
+
+        .footer-verse {
+            margin: 0;
+            font-size: 12px;
+            color: rgba(186, 230, 253, 0.88);
+        }
+
+        /* =========================================================
+           9. RESPONSIVE BREAKPOINTS (TABLET & DESKTOP)
+        ========================================================= */
+        @media (min-width: 640px) {
+            .nav-inner {
+                padding: 0 24px;
+                height: 64px;
+            }
+            .nav-brand-label { display: inline; }
+            .nav-link { font-size: 14px; padding: 7px 14px; }
+            .nav-pdf-btn { display: inline-flex; }
+            .btn-hero-pdf-mobile { display: none; }
+
+            .hero-bg { padding: 56px 24px 60px; }
+            .hero-crest { width: 144px; height: 144px; }
+            .hero-org { font-size: 16px; }
+            .hero-title { font-size: 46px; }
+            .verse-text { font-size: 20px; }
+            .info-grid { grid-template-columns: repeat(2, 1fr); }
+
+            .main-wrap { padding: 44px 24px 56px; gap: 64px; }
+            .section-title { font-size: 30px; }
+            .progress-panel { top: 72px; padding: 18px 22px; }
+            .progress-heading { font-size: 16px; }
+            .progress-status { font-size: 14px; }
+            .progress-track { height: 20px; }
+
+            .hymns-controls-row {
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+            }
+            .filter-row { justify-content: flex-start; }
+            .hymn-title { font-size: 20px; }
+            .lyrics-surface { padding: 26px 32px 32px; }
+
+            .about-card { padding: 40px 36px; }
+            .about-title { font-size: 30px; }
+            .leaders-grid { grid-template-columns: repeat(3, 1fr); }
+            .footer-title { font-size: 16px; }
+        }
+
+        @media (min-width: 768px) {
+            .nav-progress-pill { display: inline-flex; }
+            .program-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        }
+
+        @media (min-width: 1024px) {
+            .info-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+
+        /* =========================================================
+           10. PRINT / SAVE PDF STYLES
+        ========================================================= */
+        @media print {
+            .no-print { display: none !important; }
+            body { background: #ffffff !important; color: #000000 !important; }
+            .hero-bg, .about-card, .segment-art, .accordion-trigger {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .accordion-content,
+            html.js-enabled .accordion-content {
+                max-height: none !important;
+                opacity: 1 !important;
+                display: block !important;
+            }
+            .page-break { page-break-before: always; }
+        }
+    </style>
+    <script>
+        // Activate interactive accordion behavior only when JavaScript actually executes
+        document.documentElement.classList.add('js-enabled');
+    </script>
+</head>
+<body>
+
+    <!-- Sticky Mobile-First Top Navigation -->
+    <nav class="top-nav no-print" aria-label="التنقل الرئيسي">
+        <div class="nav-inner">
+            <a href="#home" class="nav-brand">
+                <span class="nav-brand-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M10.5 2h3v7.5H21v3h-7.5V22h-3v-9.5H3v-3h7.5V2z"/>
+                    </svg>
+                </span>
+                <span class="nav-brand-label">السر فين؟!</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#home" class="nav-link">الرئيسية</a>
+                <a href="#program" class="nav-link">البرنامج</a>
+                <a href="#hymns" class="nav-link">الترانيم والكورال</a>
+                <a href="#about" class="nav-link">عن الأمسية</a>
+            </div>
+
+            <a href="#program" class="nav-progress-pill">
+                <span>الإنجاز:</span>
+                <span id="nav-progress-text">0/11</span>
+            </a>
+
+            <button type="button" onclick="window.print()" class="nav-pdf-btn">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/>
+                </svg>
+                <span>PDF</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 1. HERO / الرئيسية -->
+    <header id="home" class="hero-bg">
+        <div class="hero-rays" aria-hidden="true"></div>
+        <span class="sparkle" style="width:10px;height:10px;top:32px;right:12%;animation-delay:0s"></span>
+        <span class="sparkle" style="width:8px;height:8px;top:96px;right:25%;animation-delay:0.8s"></span>
+        <span class="sparkle" style="width:12px;height:12px;top:56px;left:15%;animation-delay:1.4s"></span>
+        <span class="sparkle" style="width:8px;height:8px;bottom:64px;left:22%;animation-delay:0.4s"></span>
+        <span class="sparkle" style="width:10px;height:10px;bottom:80px;right:18%;animation-delay:1.9s"></span>
+
+        <div class="hero-container">
+            <div class="hero-crest">
+                <svg viewBox="0 0 200 200" class="w-full h-full" role="img" aria-label="شعار أمسية السر فين">
+                    <defs>
+                        <linearGradient id="crestGold" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#FFF2B2"/>
+                            <stop offset="50%" stop-color="#E4BC56"/>
+                            <stop offset="100%" stop-color="#B88924"/>
+                        </linearGradient>
+                        <radialGradient id="crestSky" cx="50%" cy="45%" r="55%">
+                            <stop offset="0%" stop-color="#4CC9F0"/>
+                            <stop offset="60%" stop-color="#105190"/>
+                            <stop offset="100%" stop-color="#082448"/>
+                        </radialGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="92" fill="url(#crestSky)" stroke="url(#crestGold)" stroke-width="6"/>
+                    <circle cx="100" cy="100" r="82" fill="none" stroke="rgba(255,225,125,0.45)" stroke-width="2" stroke-dasharray="6 5"/>
+                    <path d="M100 32 C76 32 62 50 62 72 C62 88 70 100 80 106 L74 138 L126 138 L120 106 C130 100 138 88 138 72 C138 50 124 32 100 32 Z" fill="rgba(255,225,125,0.18)" stroke="url(#crestGold)" stroke-width="3"/>
+                    <g fill="url(#crestGold)">
+                        <rect x="94" y="44" width="12" height="58" rx="3"/>
+                        <rect x="74" y="64" width="52" height="12" rx="3"/>
+                        <circle cx="100" cy="70" r="9" fill="#082448" stroke="#FFE17D" stroke-width="2.5"/>
+                        <circle cx="100" cy="70" r="3.5" fill="#FFE17D"/>
+                    </g>
+                    <path d="M46 138 Q73 122 100 136 Q127 122 154 138 L148 160 Q124 146 100 158 Q76 146 52 160 Z" fill="#FCFBF7" stroke="url(#crestGold)" stroke-width="3"/>
+                    <line x1="100" y1="136" x2="100" y2="158" stroke="#105190" stroke-width="2.5"/>
+                    <text x="148" y="64" fill="#FFE17D" font-size="22" font-weight="900" font-family="Cairo, Arial, sans-serif">؟</text>
+                </svg>
+            </div>
+
+            <p class="hero-org">
+                الكلية الإكليريكية اللاهوتية للأقباط الأرثوذكس بالأنبا رويس
+            </p>
+
+            <h1 class="hero-title">
+                أمسية: <span class="gold-text">السر فين؟!</span> 🤔
+            </h1>
+
+            <div class="verse-box">
+                <p class="verse-text">«ليعلموا سر الله الآب والمسيح»</p>
+                <p class="verse-ref">(كولوسي 2:2)</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <span class="info-emoji">📅</span>
+                    <div>
+                        <div class="info-label">التاريخ</div>
+                        <div class="info-value">السبت 2 / 1 / 2027</div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <span class="info-emoji">⏰</span>
+                    <div>
+                        <div class="info-label">الموعد</div>
+                        <div class="info-value">4:00 عصراً – 9:00 مساءً</div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <span class="info-emoji">🏛️</span>
+                    <div>
+                        <div class="info-label">المكان</div>
+                        <div class="info-value">مسرح المنارة – الكاتدرائية المرقسية بالعباسية</div>
+                    </div>
+                </div>
+                <div class="info-card highlight">
+                    <span class="info-emoji">🎟️</span>
+                    <div>
+                        <div class="info-label gold">الاشتراك: 125 جنيهاً</div>
+                        <div class="info-sub">وجبة محبة + طامبولة مجانية</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="no-print hero-actions">
+                <a href="#program" class="btn-hero-primary">
+                    📋 استعرض البرنامج وتتبع الفقرات
+                </a>
+                <a href="#hymns" class="btn-hero-secondary">
+                    🎶 كلمات الترانيم والكورال
+                </a>
+                <button type="button" onclick="window.print()" class="btn-hero-pdf-mobile">
+                    🖨️ حفظ PDF
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-wrap">
+
+        <!-- 2. PROGRAM / البرنامج + شريط إتمام فقرة -->
+        <section id="program" class="section-anchor">
+            <div class="section-head">
+                <span class="section-pill royal">
+                    رحلة الأمسية • 11 فقرة مباركة ومبهجة
+                </span>
+                <h2 class="section-title">برنامج الأمسية وشريط الإتمام 📋</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div id="progress-panel" class="no-print progress-panel">
+                <div class="progress-top">
+                    <div class="progress-info">
+                        <span class="progress-trophy">🏆</span>
+                        <div>
+                            <h3 class="progress-heading">شريط إتمام فقرات الأمسية</h3>
+                            <p id="progress-status" class="progress-status">تم إتمام 0 من 11 فقرة — 0%</p>
+                        </div>
+                    </div>
+                    <button type="button" onclick="resetProgress()" class="btn-reset">
+                        إعادة تعيين ↺
+                    </button>
+                </div>
+                <div class="progress-track">
+                    <div id="progress-bar-fill" class="progress-fill" style="width: 0%;">
+                        <span id="progress-bar-pct" class="progress-pct hidden">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pre-rendered Program Cards Grid -->
+            <div id="program-grid" class="program-grid">
+
+                <article class="segment-card" data-segment-id="1">
+                    <div class="segment-art" style="background: linear-gradient(to left, #0A3062, #105190, #2EA2DA);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <defs><radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFE17D" stop-opacity="0.7"/><stop offset="100%" stop-color="#FFE17D" stop-opacity="0"/></radialGradient></defs>
+                        <circle cx="130" cy="45" r="42" fill="url(#g1)"/>
+                        <g fill="#FFE17D"><rect x="125" y="14" width="10" height="58" rx="3"/><rect x="106" y="31" width="48" height="10" rx="3"/></g>
+                        <rect x="26" y="22" width="54" height="40" rx="8" fill="rgba(255,255,255,0.16)" stroke="#FFE17D" stroke-width="2"/>
+                        <polygon points="48,33 48,51 64,42" fill="#FFE17D"/>
+                        <text x="206" y="54" font-size="34" text-anchor="middle">🙏</text>
+                      </svg>
+                        <span class="badge-num">#1</span>
+                        <span class="badge-time">4:00 – 4:25</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 25 دقيقة</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">صلاة افتتاحية + الكلمة الافتتاحية + فيديو سيدنا</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="1" onclick="toggleSegment(1, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="2">
+                    <div class="segment-art" style="background: linear-gradient(to left, #1f2937, #374151, #b45309);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <circle cx="130" cy="45" r="36" fill="rgba(255,225,125,0.18)"/>
+                        <path d="M130 14 L158 26 L154 56 Q130 76 130 76 Q130 76 106 56 L102 26 Z" fill="#082448" stroke="#FFE17D" stroke-width="3"/>
+                        <rect x="127" y="27" width="6" height="32" rx="2" fill="#FFE17D"/>
+                        <rect x="116" y="38" width="28" height="6" rx="2" fill="#FFE17D"/>
+                        <text x="56" y="56" font-size="34" text-anchor="middle">⚔️</text>
+                        <text x="204" y="56" font-size="34" text-anchor="middle">🛡️</text>
+                      </svg>
+                        <span class="badge-num">#2</span>
+                        <span class="badge-time">4:25 – 4:50</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 25 دقيقة</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">المحاربين القدامى</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="2" onclick="toggleSegment(2, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="3">
+                    <div class="segment-art" style="background: linear-gradient(to left, #0b4f6c, #105190, #0284c7);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <path d="M62 66 Q96 50 130 62 Q164 50 198 66 L192 32 Q160 18 130 30 Q100 18 68 32 Z" fill="#FCFBF7" stroke="#FFE17D" stroke-width="2.5"/>
+                        <line x1="130" y1="30" x2="130" y2="62" stroke="#105190" stroke-width="2.5"/>
+                        <circle cx="130" cy="18" r="10" fill="#FFE17D" opacity="0.9"/>
+                        <text x="40" y="56" font-size="28" text-anchor="middle">💡</text>
+                        <text x="220" y="56" font-size="28" text-anchor="middle">✨</text>
+                      </svg>
+                        <span class="badge-num">#3</span>
+                        <span class="badge-time">4:50 – 5:00</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 10 دقائق</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">آية وفكرة</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="3" onclick="toggleSegment(3, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="4">
+                    <div class="segment-art" style="background: linear-gradient(to left, #be123c, #e11d48, #f59e0b);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <circle cx="130" cy="45" r="32" fill="#fff"/>
+                        <circle cx="130" cy="45" r="24" fill="#e11d48"/>
+                        <circle cx="130" cy="45" r="16" fill="#fff"/>
+                        <circle cx="130" cy="45" r="8" fill="#FFE17D"/>
+                        <text x="52" y="56" font-size="32" text-anchor="middle">🎯</text>
+                        <text x="208" y="56" font-size="32" text-anchor="middle">🎉</text>
+                      </svg>
+                        <span class="badge-num">#4</span>
+                        <span class="badge-time">5:00 – 5:30</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 30 دقيقة</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">ألعاب ومسابقات</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="4" onclick="toggleSegment(4, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="5">
+                    <div class="segment-art" style="background: linear-gradient(to left, #0f766e, #0d9488, #2EA2DA);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <line x1="78" y1="45" x2="130" y2="28" stroke="#FFE17D" stroke-width="2.5" stroke-dasharray="4 3"/>
+                        <line x1="182" y1="45" x2="130" y2="28" stroke="#FFE17D" stroke-width="2.5" stroke-dasharray="4 3"/>
+                        <line x1="78" y1="45" x2="182" y2="45" stroke="#FFE17D" stroke-width="2" opacity="0.6"/>
+                        <circle cx="130" cy="28" r="14" fill="#FFE17D"/>
+                        <circle cx="78" cy="52" r="12" fill="#fff"/>
+                        <circle cx="182" cy="52" r="12" fill="#fff"/>
+                        <text x="130" y="34" font-size="16" text-anchor="middle">👥</text>
+                        <text x="78" y="57" font-size="15" text-anchor="middle">🧩</text>
+                        <text x="182" y="57" font-size="15" text-anchor="middle">🤝</text>
+                      </svg>
+                        <span class="badge-num">#5</span>
+                        <span class="badge-time">5:30 – 6:00</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 30 دقيقة</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">مجموعات العمل والمسابقة</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="5" onclick="toggleSegment(5, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="6">
+                    <div class="segment-art" style="background: linear-gradient(to left, #082448, #1d4ed8, #2EA2DA);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <rect x="44" y="18" width="76" height="42" rx="14" fill="rgba(255,255,255,0.9)" stroke="#FFE17D" stroke-width="2"/>
+                        <rect x="140" y="28" width="76" height="42" rx="14" fill="rgba(255,225,125,0.92)"/>
+                        <text x="82" y="47" font-size="24" text-anchor="middle">💬</text>
+                        <text x="178" y="56" font-size="24" text-anchor="middle">🎙️</text>
+                        <text x="130" y="34" font-size="20" text-anchor="middle" fill="#FFE17D">✝</text>
+                      </svg>
+                        <span class="badge-num">#6</span>
+                        <span class="badge-time">6:00 – 7:00</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ ساعة كاملة</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">حوار مفتوح مع الآباء</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="6" onclick="toggleSegment(6, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="7">
+                    <div class="segment-art" style="background: linear-gradient(to left, #78350f, #b45309, #f59e0b);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <ellipse cx="130" cy="54" rx="48" ry="20" fill="#fde68a" stroke="#78350f" stroke-width="2.5"/>
+                        <path d="M92 50 Q130 22 168 50" fill="#d97706" stroke="#78350f" stroke-width="2"/>
+                        <text x="50" y="56" font-size="32" text-anchor="middle">🍞</text>
+                        <text x="210" y="56" font-size="32" text-anchor="middle">🍽️</text>
+                      </svg>
+                        <span class="badge-num">#7</span>
+                        <span class="badge-time">7:00 – 7:30</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 30 دقيقة</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">وجبة المحبة (أغابي)</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="7" onclick="toggleSegment(7, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="8">
+                    <div class="segment-art" style="background: linear-gradient(to left, #082448, #105190, #38bdf8);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <path d="M10 34 Q70 18 130 34 T250 34" fill="none" stroke="rgba(255,225,125,0.55)" stroke-width="1.8"/>
+                        <path d="M10 46 Q70 30 130 46 T250 46" fill="none" stroke="rgba(255,225,125,0.55)" stroke-width="1.8"/>
+                        <path d="M10 58 Q70 42 130 58 T250 58" fill="none" stroke="rgba(255,225,125,0.55)" stroke-width="1.8"/>
+                        <text x="56" y="56" font-size="32" text-anchor="middle">🎵</text>
+                        <text x="130" y="56" font-size="36" text-anchor="middle">🎤</text>
+                        <text x="204" y="56" font-size="32" text-anchor="middle">🎶</text>
+                      </svg>
+                        <span class="badge-num">#8</span>
+                        <span class="badge-time">7:30 – 7:55</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 25 دقيقة</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">كورال الكلية الإكليريكية</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="8" onclick="toggleSegment(8, this)">
+                                تحديد كمكتملة
+                            </button>
+                            <a href="#hymns" class="btn-choir">
+                                افتح كلمات الترانيم 🎶
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="9">
+                    <div class="segment-art" style="background: linear-gradient(to left, #3b0764, #6b21a8, #a855f7);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <path d="M0 0 L48 0 Q38 45 20 90 L0 90 Z" fill="rgba(255,255,255,0.12)"/>
+                        <path d="M260 0 L212 0 Q222 45 240 90 L260 90 Z" fill="rgba(255,255,255,0.12)"/>
+                        <polygon points="85,0 130,90 175,0" fill="rgba(255,225,125,0.16)"/>
+                        <text x="72" y="56" font-size="32" text-anchor="middle">🎭</text>
+                        <text x="188" y="56" font-size="32" text-anchor="middle">🎬</text>
+                      </svg>
+                        <span class="badge-num">#9</span>
+                        <span class="badge-time">7:55 – 8:25</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 30 دقيقة</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">اسكتش الإكليريكية</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="9" onclick="toggleSegment(9, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="10">
+                    <div class="segment-art" style="background: linear-gradient(to left, #082448, #105190, #d4a017);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <circle cx="130" cy="45" r="36" fill="rgba(255,225,125,0.22)"/>
+                        <g fill="#FFE17D"><rect x="125" y="14" width="10" height="60" rx="3"/><rect x="106" y="31" width="48" height="10" rx="3"/></g>
+                        <text x="58" y="56" font-size="30" text-anchor="middle">🕊️</text>
+                        <text x="202" y="56" font-size="30" text-anchor="middle">👑</text>
+                      </svg>
+                        <span class="badge-num">#10</span>
+                        <span class="badge-time">8:25 – 8:50</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 25 دقيقة</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">كلمة نيافة الأنبا أثناسيوس</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="10" onclick="toggleSegment(10, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="segment-card" data-segment-id="11">
+                    <div class="segment-art" style="background: linear-gradient(to left, #854d0e, #ca8a04, #fde047);">
+                        <svg viewBox="0 0 260 90" class="w-full h-full">
+                        <text x="56" y="58" font-size="34" text-anchor="middle">🎁</text>
+                        <text x="130" y="58" font-size="40" text-anchor="middle">🏆</text>
+                        <text x="204" y="58" font-size="34" text-anchor="middle">🎆</text>
+                      </svg>
+                        <span class="badge-num">#11</span>
+                        <span class="badge-time">8:50 – 9:00</span>
+                    </div>
+                    <div class="segment-body">
+                        <div>
+                            <div class="segment-meta">
+                                <span class="badge-duration">⏱️ 10 دقائق</span>
+                                <span class="badge-done" hidden>✓ مكتملة</span>
+                            </div>
+                            <h3 class="segment-title">الطامبولة + التكريمات + الصلاة</h3>
+                        </div>
+                        <div class="no-print segment-actions">
+                            <button type="button" class="btn-complete" data-toggle-segment="11" onclick="toggleSegment(11, this)">
+                                تحديد كمكتملة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. HYMNS & CHOIR / الترانيم والكورال -->
+        <section id="hymns" class="section-anchor page-break">
+            <div class="section-head">
+                <span class="section-pill gold">
+                    فقرة كورال الكلية الإكليريكية (7:30 – 7:55)
+                </span>
+                <h2 class="section-title">ترانيم الأمسية والكورال 🎶</h2>
+                <div class="section-underline"></div>
+                <p class="section-desc">
+                    كلمات الترانيم كاملة ومضبوطة للغناء مع الكورال — يمكنك البحث، الفلترة، تكبير الخط، أو تفعيل القراءة الليلية.
+                </p>
+            </div>
+
+            <div class="no-print hymns-controls">
+                <div class="hymns-controls-row">
+                    <div class="search-wrap">
+                        <input id="hymn-search" oninput="searchHymns(this.value)" type="search" placeholder="ابحث داخل كلمات الترانيم..." class="search-input" aria-label="ابحث داخل كلمات الترانيم">
+                        <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+                        </svg>
+                    </div>
+
+                    <div class="reading-tools">
+                        <div class="font-stepper">
+                            <button type="button" onclick="changeFontSize(-2)" title="تصغير الخط" class="btn-font">A-</button>
+                            <button type="button" onclick="changeFontSize(2)" title="تكبير الخط" class="btn-font">A+</button>
+                        </div>
+                        <button type="button" id="night-toggle" onclick="toggleNightReading()" class="btn-night">
+                            🌙 ليلي
+                        </button>
+                    </div>
+                </div>
+
+                <div class="filter-row">
+                    <button type="button" onclick="filterHymns('all', this)" class="filter-btn is-active">الكل (4)</button>
+                    <button type="button" onclick="filterHymns('hymn1', this)" class="filter-btn">جاء الملاك</button>
+                    <button type="button" onclick="filterHymns('hymn2', this)" class="filter-btn">كللت السنة بجودك</button>
+                    <button type="button" onclick="filterHymns('hymn3', this)" class="filter-btn">مش قصة وخلاص</button>
+                    <button type="button" onclick="filterHymns('hymn4', this)" class="filter-btn">ميدلي كيهك</button>
+                </div>
+            </div>
+
+            <!-- Pre-rendered Hymns Container -->
+            <div id="hymns-container" class="hymns-list">
+
+                <article class="accordion-item active" data-hymn="hymn1">
+                    <button type="button" class="accordion-trigger" style="background: linear-gradient(to left, #082448, #105190, #2EA2DA);" onclick="toggleAccordion(this)">
+                        <div class="hymn-art">
+                            <svg viewBox="0 0 300 72" class="w-full h-full">
+                        <text x="42" y="48" font-size="34" text-anchor="middle">⭐</text>
+                        <text x="150" y="48" font-size="34" text-anchor="middle">👼</text>
+                        <text x="258" y="48" font-size="34" text-anchor="middle">✨</text>
+                      </svg>
+                        </div>
+                        <div class="hymn-header-row">
+                            <div class="hymn-header-info">
+                                <span class="hymn-num">1</span>
+                                <div>
+                                    <h3 class="hymn-title">ترنيمة جاء الملاك</h3>
+                                    <p class="hymn-subtitle">البشارة وميلاد المخلص وسجود المجوس</p>
+                                </div>
+                            </div>
+                            <svg class="accordion-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="lyrics-surface">
+                            <div class="no-print lyrics-toolbar">
+                                <button type="button" class="btn-copy" onclick="copyLyrics('hymn1')">
+                                    📋 نسخ كلمات الترنيمة
+                                </button>
+                            </div>
+                            <div class="lyrics-body" style="font-size: 18px;">
+                                <div>1 جَاءَ جَاءَ الْمَلَاكُ مَلَاكُ الرَّبِّ إِلَى الْعَذْرَاءِ مَرْيَمَ</div>
+                                <div>دَخَلَ دَخَلَ إِلَيْهَا دَخَلَ الْمَلَاكُ قَالَ لَهَا سَلَامٌ</div>
+                                <div>سَلَامٌ سَلَامٌ لَكِ سَلَامٌ سَلَامٌ لَكِ</div>
+                                <div>يَا مُمْتَلِئَةً نِعْمَةً مِنَ السَّمَاءِ</div>
+                                <div>الرَّبُّ مَعَكِ الرَّبُّ مَعَكِ يَا مُبَارَكَةٍ أَنْتِ فِي النِّسَاءِ</div>
+                                <div>(فَلِذَلِكَ الْقُدُّوسُ الْمَوْلُودُ مِنْكِ يُدْعَى) 2</div>
+                                <div>ابْنَ اللَّهِ الْمَسِيحَ ابْنَ اللَّهِ</div>
+                                <div class="lyrics-spacer"></div>
+                                <div>2 جَاءَ جَاءَ فِي اللَّيْلِ جَاءَ الْمَلَاكُ وَلِلرُّعَاةِ ظَهَرَ</div>
+                                <div>جِبْرَائِيلُ الْمَلَاكُ لِكَيْ يُبَشِّرَهُمْ بِذَاكَ الْخَبَرِ</div>
+                                <div>(إِنَّهُ وُلِدَ إِنَّهُ وُلِدَ وُلِدَ لَكُمْ فِي مَدِينَةِ دَاوُدَ</div>
+                                <div>وُلِدَ مُخَلَّص وُلِدَ مُخَلِّص مُخَلَّصُ الْمَسِيحُ الْمَوْلُودُ</div>
+                                <div>جُنْدُ الرَّبِّ فِي الْأَعَالِي قَالُوا الْمَجْدُ فِي الْأَعَالِي)2</div>
+                                <div>وَسَلَامٌ وَسَلَامٌ وَعَلَى الْأَرْضِ السَّلَامُ</div>
+                                <div class="lyrics-spacer"></div>
+                                <div>قَالَ الْمَجُوسُ لَمَّا رَأَوْا فِي الْمَشْرِقِ رَأَوْا نَجْمَ الْمَوْلُودِ</div>
+                                <div>جِئْنَا جِئْنَا لِنَسْجُدَ نَسْجُدُ لَهُ نَسْجُدُ لِمَلِكِ الْيَهُودِ</div>
+                                <div>مَعَنَا ذَهَبُ الْمَلَكُوتِ مَعَنَا مُرّ الصَّلْبُوتِ مَعَنَا لُبَانٌ رَمْزُ الْكَهَنُوتِ</div>
+                                <div>جَاءَ لِأَجْلِنَا مِنْ أَجْلِ حُبِّنَا جَاءَ الْمَسِيحُ لِخَلَاصِنَا</div>
+                                <div>(يَا لَبَهْجَةِ الْمِيلَادِ يَا لِفَرْحَةِ الْعِبَادِ)2</div>
+                                <div>بِالْقُدُّوسِ</div>
+                                <div>بتشويس إيسوس بخرستوس</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="accordion-item" data-hymn="hymn2">
+                    <button type="button" class="accordion-trigger" style="background: linear-gradient(to left, #78350f, #b45309, #E4BC56);" onclick="toggleAccordion(this)">
+                        <div class="hymn-art">
+                            <svg viewBox="0 0 300 72" class="w-full h-full">
+                        <text x="42" y="48" font-size="34" text-anchor="middle">☀️</text>
+                        <text x="150" y="48" font-size="36" text-anchor="middle">👑</text>
+                        <text x="258" y="48" font-size="34" text-anchor="middle">🌾</text>
+                      </svg>
+                        </div>
+                        <div class="hymn-header-row">
+                            <div class="hymn-header-info">
+                                <span class="hymn-num">2</span>
+                                <div>
+                                    <h3 class="hymn-title">ترنيمة كللت السنة بجودك</h3>
+                                    <p class="hymn-subtitle">تسبيح وشكر وبركة العام الجديد</p>
+                                </div>
+                            </div>
+                            <svg class="accordion-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="lyrics-surface">
+                            <div class="no-print lyrics-toolbar">
+                                <button type="button" class="btn-copy" onclick="copyLyrics('hymn2')">
+                                    📋 نسخ كلمات الترنيمة
+                                </button>
+                            </div>
+                            <div class="lyrics-body" style="font-size: 18px;">
+                                <div>(كلَّلْتَ السنة بجودك وآثارُكَ تقطرُ دسمًا</div>
+                                <div>كلُّ القلب يشيد حمدك وتهلك نفسي ترنما)2</div>
+                                <div class="lyrics-spacer"></div>
+                                <div>1 لك ينبغي التسبيح يا مخلصي المسيح</div>
+                                <div>ولك تهدي القلوب حبها الحق الصحيح</div>
+                                <div>ونغني لاسمك ونذيع برك ونعلي مجدك</div>
+                                <div>وسط ذا الكون الفسيح</div>
+                                <div class="lyrics-spacer"></div>
+                                <div>2 طوبي للذي تختار كيما يسكن الديار</div>
+                                <div>حيث ترتوي النفوس من ينابيع غزار</div>
+                                <div>يا رجاء اليائسين يا عزاء البائسين</div>
+                                <div>يا منجي الساقطين من مهالك الشقاء</div>
+                                <div class="lyrics-spacer"></div>
+                                <div>3 يا مهدئ البحور حينما الموج يثور</div>
+                                <div>فتخافُ الأرض من آية الربِّ الجسور</div>
+                                <div>يا مثبت الجبال بقُواك ذا الجلال</div>
+                                <div>يا محقق الأمال حينما القلب يخور</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="accordion-item" data-hymn="hymn3">
+                    <button type="button" class="accordion-trigger" style="background: linear-gradient(to left, #0f766e, #105190, #2EA2DA);" onclick="toggleAccordion(this)">
+                        <div class="hymn-art">
+                            <svg viewBox="0 0 300 72" class="w-full h-full">
+                        <text x="42" y="48" font-size="34" text-anchor="middle">💧</text>
+                        <text x="150" y="48" font-size="34" text-anchor="middle">❤️</text>
+                        <text x="258" y="48" font-size="34" text-anchor="middle">✝️</text>
+                      </svg>
+                        </div>
+                        <div class="hymn-header-row">
+                            <div class="hymn-header-info">
+                                <span class="hymn-num">3</span>
+                                <div>
+                                    <h3 class="hymn-title">ترنيمة مش قصة وخلاص</h3>
+                                    <p class="hymn-subtitle">عن سر التجسد والخلاص والحياة الجديدة</p>
+                                </div>
+                            </div>
+                            <svg class="accordion-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="lyrics-surface">
+                            <div class="no-print lyrics-toolbar">
+                                <button type="button" class="btn-copy" onclick="copyLyrics('hymn3')">
+                                    📋 نسخ كلمات الترنيمة
+                                </button>
+                            </div>
+                            <div class="lyrics-body" style="font-size: 18px;">
+                                <div>(يوم الميلاد يوم ما قلبي ليك عاد</div>
+                                <div>ونادى بملكك عليه</div>
+                                <div>مجدك في يكون ولا غيرك في الكون</div>
+                                <div>يستحق إني أسجد ليه)2</div>
+                                <div class="lyrics-spacer"></div>
+                                <div>(1) ميلادك ربي مش قصة وخلاص</div>
+                                <div>ده بميلادك ربي أنا لي خلاص 2</div>
+                                <div>قد لي خطواتي وغيرلي حياتي</div>
+                                <div>واقبلني ربي ابن ليك</div>
+                                <div class="lyrics-spacer"></div>
+                                <div>(2) محتاج اقابلك وتغير اللي قابلك</div>
+                                <div>كان تايه وانت مش معاه</div>
+                                <div>ساعدني يا ربي ارويلي قلبي</div>
+                                <div>أنا محتاج لماء الحياة 2</div>
+                                <div class="lyrics-spacer"></div>
+                                <div>(وارجع اهتف باعلى صوت</div>
+                                <div>وانا بيك يا يسوع مبسوط)2</div>
+                                <div>انت هاتكون يا خالق الكون</div>
+                                <div>الملك الوحيد لقلبي</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="accordion-item" data-hymn="hymn4">
+                    <button type="button" class="accordion-trigger" style="background: linear-gradient(to left, #4c1d95, #105190, #2EA2DA);" onclick="toggleAccordion(this)">
+                        <div class="hymn-art">
+                            <svg viewBox="0 0 300 72" class="w-full h-full">
+                        <text x="42" y="48" font-size="34" text-anchor="middle">🔥</text>
+                        <text x="150" y="48" font-size="34" text-anchor="middle">🕊️</text>
+                        <text x="258" y="48" font-size="34" text-anchor="middle">👑</text>
+                      </svg>
+                        </div>
+                        <div class="hymn-header-row">
+                            <div class="hymn-header-info">
+                                <span class="hymn-num">4</span>
+                                <div>
+                                    <h3 class="hymn-title">ميدلي كيهك (العليقة + خطرت حمامة + أمدح في البتول)</h3>
+                                    <p class="hymn-subtitle">باقة مدائح السيدة العذراء مريم</p>
+                                </div>
+                            </div>
+                            <svg class="accordion-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="lyrics-surface">
+                            <div class="no-print lyrics-toolbar">
+                                <button type="button" class="btn-copy" onclick="copyLyrics('hymn4')">
+                                    📋 نسخ كلمات الترنيمة
+                                </button>
+                            </div>
+                            <div class="lyrics-body" style="font-size: 18px;">
+                                <div>العليقة التي رآها موسى النبي في البرية</div>
+                                <div>والنيران تشعل جواها ولم تمسسها بأذية</div>
+                                <div>مثال أم النور طوباها حملت جمر اللاهوتية</div>
+                                <div>تسعة أشهر في أحشاها وهي عذراء ببكورية</div>
+                                <div>أنا أفتح فمي وأتكلم وأنطق بأسرار خفية</div>
+                                <div>بكرامة أم النور مريم طوباك يا زين البشرية</div>
+                                <div>بابنك يا زين العالم صرنا أحرارًا بعد العبودية</div>
+                                <div>ومن أسر إبليس خلصنا طوباك يا زين البشرية</div>
+                                <div class="lyrics-divider">✦ ✦ ✦</div>
+                                <div>خطرت حمامة في بيت زكريا وفي أميالها أعطت سلام</div>
+                                <div>فخرجت ذات العقورية</div>
+                                <div>للقاء والدة منشئ الأنام</div>
+                                <div>السماء الثانية الجسدية</div>
+                                <div>مريم عرش الله المتعال</div>
+                                <div>قبلت البشري الجبرائيلية</div>
+                                <div>بالابن الخالق تحبلين</div>
+                                <div>حين بشرها الملاك وقال</div>
+                                <div>وأعطاها علامة للتصديق</div>
+                                <div>واليوم حبلي بنبي وصديق</div>
+                                <div>اليصابات عاقر لسنين</div>
+                                <div class="lyrics-divider">✦ ✦ ✦</div>
+                                <div>أمدح في البتول وأشرح عنها وأقول أنت أصل الأصول</div>
+                                <div>يا جوهر مكنون</div>
+                                <div>بابنك يا ستنا خلاص جنسنا قد بلغنا المنى ونحن بك فرحون</div>
+                                <div>جاك غبريال ببشاير و اقوال وقبلت ما قال</div>
+                                <div>وهو سر مكنون</div>
+                                <div>حل بكلمته وشرح قدرته صرت کسمائه یا مریم</div>
+                                <div>يا ابنه صهيون</div>
+                                <div>داود قال عنك الملك اشتهي حسنك وتجسد منك</div>
+                                <div>رب العرش المكنون</div>
+                                <div>ربوات ثم الوف حول العرش وقوف وطوائف وصفوف</div>
+                                <div>یا مریم وشهداء متصلون</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div id="hymns-empty" class="empty-search hidden">لا توجد ترنيمة مطابقة للبحث.</div>
+        </section>
+
+        <!-- 4. ABOUT / عن الأمسية -->
+        <section id="about" class="section-anchor">
+            <div class="about-card">
+                <div class="about-inner">
+                    <span class="about-pill">عن الأمسية والقيادات</span>
+                    <h2 class="about-title">برعاية وبصلوات الآباء 🙏</h2>
+                    <div class="leaders-grid">
+                        <div class="leader-card">
+                            <div class="leader-emoji">✝️</div>
+                            <div class="leader-prefix">بصلوات قداسة</div>
+                            <div class="leader-name">البابا تواضروس الثاني</div>
+                            <div class="leader-role">بابا وبطريرك الكرازة المرقسية وعميد الكلية الإكليريكية</div>
+                        </div>
+                        <div class="leader-card">
+                            <div class="leader-emoji">🛡️</div>
+                            <div class="leader-prefix">بإشراف نيافة الحبر الجليل</div>
+                            <div class="leader-name">الأنبا مكاري</div>
+                            <div class="leader-role">أسقف عام شبرا الجنوبية ووكيل الكلية الإكليريكية</div>
+                        </div>
+                        <div class="leader-card">
+                            <div class="leader-emoji">🌟</div>
+                            <div class="leader-prefix">بحضور وتشريف نيافة</div>
+                            <div class="leader-name">الأنبا أثناسيوس</div>
+                            <div class="leader-role">أسقف عام حدائق القبة والمشرف الروحي بالكلية</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Toast Notification for Copy -->
+    <div id="toast" class="no-print toast" role="status" aria-live="polite">
+        تم نسخ كلمات الترنيمة بنجاح ✅
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p class="footer-title">
+            أمسية: السر فين؟! • الكلية الإكليريكية اللاهوتية بالأنبا رويس • السبت 2 / 1 / 2027
+        </p>
+        <p class="footer-verse">«ليعلموا سر الله الآب والمسيح» (كولوسي 2:2)</p>
+    </footer>
+
+    <script>
+        (function () {
+            var STORAGE_KEY = 'alser_fein_completed_segments_v1';
+            var TOTAL_SEGMENTS = 11;
+
+            var HYMN_TEXTS = {"hymn1":{"title":"ترنيمة جاء الملاك","lyrics":"1 جَاءَ جَاءَ الْمَلَاكُ مَلَاكُ الرَّبِّ إِلَى الْعَذْرَاءِ مَرْيَمَ\nدَخَلَ دَخَلَ إِلَيْهَا دَخَلَ الْمَلَاكُ قَالَ لَهَا سَلَامٌ\nسَلَامٌ سَلَامٌ لَكِ سَلَامٌ سَلَامٌ لَكِ\nيَا مُمْتَلِئَةً نِعْمَةً مِنَ السَّمَاءِ\nالرَّبُّ مَعَكِ الرَّبُّ مَعَكِ يَا مُبَارَكَةٍ أَنْتِ فِي النِّسَاءِ\n(فَلِذَلِكَ الْقُدُّوسُ الْمَوْلُودُ مِنْكِ يُدْعَى) 2\nابْنَ اللَّهِ الْمَسِيحَ ابْنَ اللَّهِ\n\n2 جَاءَ جَاءَ فِي اللَّيْلِ جَاءَ الْمَلَاكُ وَلِلرُّعَاةِ ظَهَرَ\nجِبْرَائِيلُ الْمَلَاكُ لِكَيْ يُبَشِّرَهُمْ بِذَاكَ الْخَبَرِ\n(إِنَّهُ وُلِدَ إِنَّهُ وُلِدَ وُلِدَ لَكُمْ فِي مَدِينَةِ دَاوُدَ\nوُلِدَ مُخَلَّص وُلِدَ مُخَلِّص مُخَلَّصُ الْمَسِيحُ الْمَوْلُودُ\nجُنْدُ الرَّبِّ فِي الْأَعَالِي قَالُوا الْمَجْدُ فِي الْأَعَالِي)2\nوَسَلَامٌ وَسَلَامٌ وَعَلَى الْأَرْضِ السَّلَامُ\n\nقَالَ الْمَجُوسُ لَمَّا رَأَوْا فِي الْمَشْرِقِ رَأَوْا نَجْمَ الْمَوْلُودِ\nجِئْنَا جِئْنَا لِنَسْجُدَ نَسْجُدُ لَهُ نَسْجُدُ لِمَلِكِ الْيَهُودِ\nمَعَنَا ذَهَبُ الْمَلَكُوتِ مَعَنَا مُرّ الصَّلْبُوتِ مَعَنَا لُبَانٌ رَمْزُ الْكَهَنُوتِ\nجَاءَ لِأَجْلِنَا مِنْ أَجْلِ حُبِّنَا جَاءَ الْمَسِيحُ لِخَلَاصِنَا\n(يَا لَبَهْجَةِ الْمِيلَادِ يَا لِفَرْحَةِ الْعِبَادِ)2\nبِالْقُدُّوسِ\nبتشويس إيسوس بخرستوس"},"hymn2":{"title":"ترنيمة كللت السنة بجودك","lyrics":"(كلَّلْتَ السنة بجودك وآثارُكَ تقطرُ دسمًا\nكلُّ القلب يشيد حمدك وتهلك نفسي ترنما)2\n\n1 لك ينبغي التسبيح يا مخلصي المسيح\nولك تهدي القلوب حبها الحق الصحيح\nونغني لاسمك ونذيع برك ونعلي مجدك\nوسط ذا الكون الفسيح\n\n2 طوبي للذي تختار كيما يسكن الديار\nحيث ترتوي النفوس من ينابيع غزار\nيا رجاء اليائسين يا عزاء البائسين\nيا منجي الساقطين من مهالك الشقاء\n\n3 يا مهدئ البحور حينما الموج يثور\nفتخافُ الأرض من آية الربِّ الجسور\nيا مثبت الجبال بقُواك ذا الجلال\nيا محقق الأمال حينما القلب يخور"},"hymn3":{"title":"ترنيمة مش قصة وخلاص","lyrics":"(يوم الميلاد يوم ما قلبي ليك عاد\nونادى بملكك عليه\nمجدك في يكون ولا غيرك في الكون\nيستحق إني أسجد ليه)2\n\n(1) ميلادك ربي مش قصة وخلاص\nده بميلادك ربي أنا لي خلاص 2\nقد لي خطواتي وغيرلي حياتي\nواقبلني ربي ابن ليك\n\n(2) محتاج اقابلك وتغير اللي قابلك\nكان تايه وانت مش معاه\nساعدني يا ربي ارويلي قلبي\nأنا محتاج لماء الحياة 2\n\n(وارجع اهتف باعلى صوت\nوانا بيك يا يسوع مبسوط)2\nانت هاتكون يا خالق الكون\nالملك الوحيد لقلبي"},"hymn4":{"title":"ميدلي كيهك (العليقة + خطرت حمامة + أمدح في البتول)","lyrics":"العليقة التي رآها موسى النبي في البرية\nوالنيران تشعل جواها ولم تمسسها بأذية\nمثال أم النور طوباها حملت جمر اللاهوتية\nتسعة أشهر في أحشاها وهي عذراء ببكورية\nأنا أفتح فمي وأتكلم وأنطق بأسرار خفية\nبكرامة أم النور مريم طوباك يا زين البشرية\nبابنك يا زين العالم صرنا أحرارًا بعد العبودية\nومن أسر إبليس خلصنا طوباك يا زين البشرية\n+++++++\nخطرت حمامة في بيت زكريا وفي أميالها أعطت سلام\nفخرجت ذات العقورية\nللقاء والدة منشئ الأنام\nالسماء الثانية الجسدية\nمريم عرش الله المتعال\nقبلت البشري الجبرائيلية\nبالابن الخالق تحبلين\nحين بشرها الملاك وقال\nوأعطاها علامة للتصديق\nواليوم حبلي بنبي وصديق\nاليصابات عاقر لسنين\n+++++++\nأمدح في البتول وأشرح عنها وأقول أنت أصل الأصول\nيا جوهر مكنون\nبابنك يا ستنا خلاص جنسنا قد بلغنا المنى ونحن بك فرحون\nجاك غبريال ببشاير و اقوال وقبلت ما قال\nوهو سر مكنون\nحل بكلمته وشرح قدرته صرت کسمائه یا مریم\nيا ابنه صهيون\nداود قال عنك الملك اشتهي حسنك وتجسد منك\nرب العرش المكنون\nربوات ثم الوف حول العرش وقوف وطوائف وصفوف\nیا مریم وشهداء متصلون"}};
+
+            function safeLoadCompleted() {
+                try {
+                    var raw = window.localStorage.getItem(STORAGE_KEY);
+                    var parsed = JSON.parse(raw || '[]');
+                    return Array.isArray(parsed) ? parsed : [];
+                } catch (e) {
+                    return [];
+                }
+            }
+
+            function safeSaveCompleted(list) {
+                try {
+                    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+                } catch (e) {
+                    // Ignore storage restrictions in offline/sandboxed mobile viewers
+                }
+            }
+
+            function normalizeArabic(str) {
+                return (str || '')
+                    .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+                    .replace(/[أإآ]/g, 'ا')
+                    .replace(/ة/g, 'ه')
+                    .replace(/ى/g, 'ي')
+                    .trim()
+                    .toLowerCase();
+            }
+
+            var completed = safeLoadCompleted();
+            var currentFontSize = 18;
+            var currentFilter = 'all';
+            var toastTimer = null;
+
+            function spawnConfetti(el) {
+                if (!el || !el.getBoundingClientRect) return;
+                var rect = el.getBoundingClientRect();
+                var colors = ['#FFE17D', '#2EA2DA', '#22c55e', '#f43f5e', '#a855f7'];
+                for (var i = 0; i < 14; i++) {
+                    var dot = document.createElement('div');
+                    dot.className = 'confetti-pop';
+                    dot.style.background = colors[i % colors.length];
+                    dot.style.left = (rect.left + rect.width / 2) + 'px';
+                    dot.style.top = (rect.top + rect.height / 2) + 'px';
+                    var angle = (Math.PI * 2 * i) / 14;
+                    var dist = 40 + Math.random() * 55;
+                    dot.style.setProperty('--tx', (Math.cos(angle) * dist) + 'px');
+                    dot.style.setProperty('--ty', (Math.sin(angle) * dist - 20) + 'px');
+                    document.body.appendChild(dot);
+                    (function (node) {
+                        setTimeout(function () {
+                            if (node && node.parentNode) node.parentNode.removeChild(node);
+                        }, 950);
+                    })(dot);
+                }
+            }
+
+            function syncProgramUI() {
+                var cards = document.querySelectorAll('.segment-card[data-segment-id]');
+                cards.forEach(function (card) {
+                    var id = Number(card.getAttribute('data-segment-id'));
+                    var isDone = completed.indexOf(id) !== -1;
+                    card.classList.toggle('completed', isDone);
+                    var doneBadge = card.querySelector('.badge-done');
+                    if (doneBadge) doneBadge.hidden = !isDone;
+                    var btn = card.querySelector('[data-toggle-segment]');
+                    if (btn) btn.textContent = isDone ? 'تمت الفقرة ✓' : 'تحديد كمكتملة';
+                });
+
+                var count = completed.length;
+                var pct = Math.round((count / TOTAL_SEGMENTS) * 100);
+                var statusEl = document.getElementById('progress-status');
+                if (statusEl) statusEl.textContent = 'تم إتمام ' + count + ' من ' + TOTAL_SEGMENTS + ' فقرة — ' + pct + '%';
+
+                var fillEl = document.getElementById('progress-bar-fill');
+                if (fillEl) fillEl.style.width = pct + '%';
+
+                var pctLabel = document.getElementById('progress-bar-pct');
+                if (pctLabel) {
+                    pctLabel.textContent = pct + '%';
+                    pctLabel.classList.toggle('hidden', pct < 12);
+                }
+
+                var navText = document.getElementById('nav-progress-text');
+                if (navText) navText.textContent = count + '/' + TOTAL_SEGMENTS;
+            }
+
+            window.toggleSegment = function (id, btn) {
+                var idx = completed.indexOf(id);
+                if (idx !== -1) {
+                    completed.splice(idx, 1);
+                } else {
+                    completed.push(id);
+                    if (btn) spawnConfetti(btn);
+                }
+                safeSaveCompleted(completed);
+                syncProgramUI();
+            };
+
+            window.resetProgress = function () {
+                completed = [];
+                safeSaveCompleted(completed);
+                syncProgramUI();
+            };
+
+            window.toggleAccordion = function (btn) {
+                var item = btn && btn.closest('.accordion-item');
+                if (item) item.classList.toggle('active');
+            };
+
+            function applyHymnFilters(searchVal) {
+                var q = normalizeArabic(searchVal);
+                var items = document.querySelectorAll('.accordion-item[data-hymn]');
+                var visibleCount = 0;
+
+                items.forEach(function (item) {
+                    var id = item.getAttribute('data-hymn');
+                    var data = HYMN_TEXTS[id] || { title: '', lyrics: '' };
+                    var matchFilter = currentFilter === 'all' || id === currentFilter;
+                    var matchSearch = !q ||
+                        normalizeArabic(data.title).indexOf(q) !== -1 ||
+                        normalizeArabic(data.lyrics).indexOf(q) !== -1;
+
+                    var show = matchFilter && matchSearch;
+                    item.classList.toggle('hidden', !show);
+                    if (show) {
+                        visibleCount++;
+                        if (currentFilter !== 'all' || q.length > 0) {
+                            item.classList.add('active');
+                        }
+                    }
+                });
+
+                var emptyEl = document.getElementById('hymns-empty');
+                if (emptyEl) emptyEl.classList.toggle('hidden', visibleCount > 0);
+            }
+
+            window.filterHymns = function (id, btn) {
+                currentFilter = id;
+                document.querySelectorAll('.filter-btn').forEach(function (b) {
+                    b.classList.remove('is-active');
+                });
+                if (btn) btn.classList.add('is-active');
+                var searchInput = document.getElementById('hymn-search');
+                applyHymnFilters(searchInput ? searchInput.value : '');
+            };
+
+            window.searchHymns = function (val) {
+                applyHymnFilters(val);
+            };
+
+            window.changeFontSize = function (delta) {
+                currentFontSize = Math.min(30, Math.max(14, currentFontSize + delta));
+                document.querySelectorAll('.lyrics-body').forEach(function (el) {
+                    el.style.fontSize = currentFontSize + 'px';
+                });
+            };
+
+            window.toggleNightReading = function () {
+                var section = document.getElementById('hymns');
+                var isNight = section && section.classList.toggle('night-reading');
+                var toggle = document.getElementById('night-toggle');
+                if (toggle) toggle.textContent = isNight ? '☀️ نهاري' : '🌙 ليلي';
+            };
+
+            function showToast(msg) {
+                var toast = document.getElementById('toast');
+                if (!toast) return;
+                if (msg) toast.textContent = msg;
+                toast.style.opacity = '1';
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(function () {
+                    toast.style.opacity = '0';
+                }, 2200);
+            }
+
+            function fallbackCopy(text) {
+                try {
+                    var ta = document.createElement('textarea');
+                    ta.value = text;
+                    ta.setAttribute('readonly', '');
+                    ta.style.position = 'fixed';
+                    ta.style.opacity = '0';
+                    document.body.appendChild(ta);
+                    ta.focus();
+                    ta.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(ta);
+                    showToast('تم نسخ كلمات الترنيمة بنجاح ✅');
+                } catch (e) {
+                    showToast('تعذر النسخ التلقائي — يمكنك التحديد والنسخ يدوياً');
+                }
+            }
+
+            window.copyLyrics = function (id) {
+                var data = HYMN_TEXTS[id];
+                if (!data) return;
+                var text = data.title + '\n\n' + data.lyrics;
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(text).then(function () {
+                        showToast('تم نسخ كلمات الترنيمة بنجاح ✅');
+                    }).catch(function () {
+                        fallbackCopy(text);
+                    });
+                } else {
+                    fallbackCopy(text);
+                }
+            };
+
+            syncProgramUI();
+        })();
+    </script>
+</body>
+</html>
